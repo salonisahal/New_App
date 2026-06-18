@@ -6,6 +6,7 @@ export const subjects: Subject[] = [
   { id: 'subj-2', title: 'Geography', color: colors.accent, icon: 'globe' },
   { id: 'subj-3', title: 'Biology', color: colors.success, icon: 'leaf' },
   { id: 'subj-4', title: 'Chemistry', color: colors.warning, icon: 'flask' },
+  { id: 'subj-5', title: 'Sports', color: colors.primaryDark, icon: 'football' },
 ];
 
 export const lessons: Lesson[] = [
@@ -80,5 +81,17 @@ export const lessons: Lesson[] = [
     endTime: '13:15',
     day: 'Fri',
     color: colors.card,
+  },
+  {
+    id: 'lesson-7',
+    subjectId: 'subj-5',
+    title: 'Sports',
+    chapter: 'Skills Lab: Team Drills',
+    room: 'Gym 1-A',
+    instructor: 'Cameron Fields',
+    startTime: '08:30',
+    endTime: '09:45',
+    day: 'Mon',
+    color: colors.primary,
   },
 ];
